@@ -1,1 +1,0 @@
-This section describes how the automatic module declaration function works in Veripy with various hacks to modify the default behavior to achieve your desired IO declarations.
