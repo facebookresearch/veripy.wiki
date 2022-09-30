@@ -19,6 +19,11 @@
 * [Limitation on Multi-Dimensional Declarations](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#limitation-on-multi-dimensional-declarations)
 
 ### [Pre Processor](https://github.com/facebookresearch/veripy/wiki/Pre-Processor)
+* [Pre-Processor Macro Definition](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#pre-processor-macro-definition)
+* [Un-Define a Pre-Processor Macro](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#un-define-a-pre-processor-macro)
+* [#ifdef / #ifndef / #elif / #else / #endif](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#ifdef--ifndef--elif--else--endif)
+* [Pre-Processor Examples](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#pre-processor-examples)
+* [Embedding #define in SystemVerilog code](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#embedding-define-in-systemverilog-code)
 
 ### [Submodule Instantiation](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation)
 
