@@ -11,5 +11,7 @@
 
 # **VeriPy Framework**
 
-<img width="1207" alt="Veripy_Framework" src="https://user-images.githubusercontent.com/18280417/193168716-fc3d5ce7-ec1a-4850-8a23-6e5271bbf202.png">
+<img width="1212" alt="Veripy_Framework" src="https://user-images.githubusercontent.com/18280417/193168929-51c0a10e-61a6-4937-8f98-b5cffce19176.png">
+
+
 
