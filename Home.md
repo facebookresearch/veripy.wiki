@@ -58,4 +58,22 @@ in the following example, during the debug RTL owner identifies a need for gener
 
 <img width="1070" alt="why_automation" src="https://user-images.githubusercontent.com/18280417/193172098-cfc87192-a48f-4350-9515-89ce39bab312.png">
 
+# **Templates & Examples**
+
+**A System Verilog Input File Template**
+
+<img width="350" alt="Example_PSV" src="https://user-images.githubusercontent.com/18280417/193186501-74269fe3-f4c9-40aa-91a3-2ce0d5000b78.png">
+
+**A System Verilog Input File Template**
+
+<img width="350" alt="Example_PV" src="https://user-images.githubusercontent.com/18280417/193186511-20a5264e-c658-4160-8f1f-e4d626f003b5.png">
+
+**An Example System Verilog Input**
+
+<img width="350" alt="Sample_PSV" src="https://user-images.githubusercontent.com/18280417/193186523-d9099349-2bfe-4987-bd31-fc7d592d7f20.png">
+
+**A Generated System Verilog File by VeriPy**
+
+<img width="350" alt="Sample sv" src="https://user-images.githubusercontent.com/18280417/193186530-735b9750-2023-4d01-add7-f1f32dd2b2f2.png">
+
 
