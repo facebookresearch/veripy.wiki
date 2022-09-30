@@ -62,6 +62,7 @@ These variables can be used
 <img width="400" alt="Embedded_python_input" src="https://user-images.githubusercontent.com/18280417/193203664-143453b6-6523-4d3e-82cd-2435ee9dd187.png">
 
 <br> 
+
 **Output:** 
 
 <img width="400" alt="Embedded_python_output" src="https://user-images.githubusercontent.com/18280417/193203679-1ebcaca4-8350-43a8-87ec-c962af12329a.png">
