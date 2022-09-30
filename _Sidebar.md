@@ -7,15 +7,15 @@
 * [Templates & Examples](https://github.com/facebookresearch/veripy/wiki#templates--examples)
 
 ### [Module I O Generation](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation) 
-* [Automated Module Declaration](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#automated-module-declaration)
+* [Auto Module Declaration](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#automated-module-declaration)
 * [Spec Flow Based Module Declaration](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#spec-flow-based-module-declaration)
 * [Module Declaration with Params](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#module-declaration-with-params)
 * [Incremental IO Generation](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#incremental-io-generation)
 
 ### [Wires \ Regs \ Logics Generation](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation) 
-* [Automated Wires Declaration (Verilog Mode)](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-wires-declaration-verilog-mode)
-* [Automated Regs Declaration (Verilog Mode)](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-regs-declaration-verilog-mode)
-* [Automated Logics Declaration (SystemVerilog Mode)](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-logics-declaration-systemverilog-mode)
+* [Auto Wires Declaration](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-wires-declaration-verilog-mode)
+* [Auto Regs Declaration](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-regs-declaration-verilog-mode)
+* [Auto Logics Declaration](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-logics-declaration-systemverilog-mode)
 * [Limitation on Multi-Dimensional Declarations](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#limitation-on-multi-dimensional-declarations)
 
 ### [Pre Processor](https://github.com/facebookresearch/veripy/wiki/Pre-Processor)
