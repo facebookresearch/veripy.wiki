@@ -18,6 +18,13 @@ VeriPy input file *.psv or *.pv can be a mix of
 * Embedded python scripts <br>
 * Various VeriPy calls.
 
+# **Basic Operation**
+* Gather all the assigned signals and input conditions with bit definitions.
+* If an assigned logic/reg/wire is not used locally, then it becomes an output port.
+* If an input condition that is not locally generated, then it becomes an input port.
+* All other will be declared locally as reg/wire/logic.
+* User can embed Force commands to changed the default behavior.
+
 # **VeriPy Framework**
 <img width="1212" alt="Veripy_Framework" src="https://user-images.githubusercontent.com/18280417/193168929-51c0a10e-61a6-4937-8f98-b5cffce19176.png">
 
