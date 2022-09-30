@@ -57,3 +57,33 @@ VeriPy does automatic instantiation of sub-modules for any RTL integration tasks
 `&Connect   <sub_port_name>    <CONSTANT|PARAMETER|DEFINE>;`
 * Connect a submodule port to a CONSTANT or parameter or define.
 
+`&Connect   <sub_port_name>;`
+* Keeps a sub module port unconnected.
+
+`&Connect   /<search_pattern>/   /<replace_pattern>/   [INPUTS|OUTPUTS];`
+* Search and replace the matched sub module ports. 
+* Optional [INPUT|OUTPUT] to apply the renaming only on either input or output ports.
+
+`&Connect    /<search_pattern>/   “”   [INPUTS|OUTPUTS];`
+* The matched sub module ports will be left unconnected at the top. 
+* “” – Nedded in place for replacement value when you use filter option.
+* Optional [INPUT|OUTPUT] to apply only on either input or output ports.
+ 
+
+# &EndInstance;
+`&EndInstance; `
+* Needed to close an auto instantiation commands.
+
+# Example
+
+<img width="250" alt="Auto_Instantiation" src="https://user-images.githubusercontent.com/18280417/193199524-46dff2e5-aaee-4ca6-82a7-9c3d2908edb1.png">
+
+# Build Command
+User can embed a build command arguments for a particular sub-module along with the instantiation commands. In this case, “” will be added on the VeriPy run command
+
+<img width="350" alt="build_command" src="https://user-images.githubusercontent.com/18280417/193199925-126ff4d6-9429-463a-8a5e-aff364d25e90.png"> 
+ 
+
+
+In the above example, "–hash_define_vars MATRIX_SIZE=16" will be passed to build the sub-module.
+
