@@ -3,14 +3,14 @@ This section describes how the automatic module declaration function works in Ve
 There are two ways a module declaration can be generated.
 
 
-## ***Automated IO Declaration*** 
+# ***Automated IO Declaration*** 
 
 `&Module;` 
 
 * Generates module declaration automatically
  
 
-## ***Spec Flow Based IO Declaration*** 
+# ***Spec Flow Based IO Declaration*** 
 
 `&ModuleDef; ` 
 
@@ -18,7 +18,7 @@ There are two ways a module declaration can be generated.
 * Checks with the module specification and reports error for missing port or any additional port generated
 * This avoids compile errors at higher level blocks due to missing ports or new ports.
 
-## ***Module IO Generation with Parameters*** 
+# ***Module IO Generation with Parameters*** 
  
 `&Module(<PARAMS>);` 
 * <PARAMS> option allows user to add parameters as part of module definition.
@@ -37,7 +37,7 @@ There are two ways a module declaration can be generated.
 `) (`  <br> <br>
 
 
-## ***Incremental IO Generation***  
+# ***Incremental IO Generation***  
 VeriPy is capable of generating input and output ports incrementally when there are manually declared ports in the input *.psv or *.pv file.
 
 `&Ports;`
