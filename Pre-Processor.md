@@ -43,3 +43,29 @@ VeriPy supports various conditional macro usage in an input *.psv or *.pv to ena
 
 **`#endif`** <br> <br> 
 
+
+# ***Pre-Processor Examples***  
+
+<img width="500" alt="Pre-processor_example" src="https://user-images.githubusercontent.com/18280417/193193373-cdbf0429-67d7-4dbd-b62f-3d9c34204153.png"> 
+ 
+
+# ***Embedding #define in SystemVerilog code***  
+VeriPy allows embedding pre-processor macros directly in the verilog code. After pre-processing, the macro will be replaced with the value which can be a numeric or string.
+
+**Usage: **
+#{<PRE_PROCESSOR_MACRO>}
+
+At the end of pre-processing, #{<PRE_PROCESSOR_MACRO>} will be replaced with the value. 
+
+
+<img width="400" alt="Pre-processor_macro_in_sv" src="https://user-images.githubusercontent.com/18280417/193193793-002fff65-b882-4785-82e1-ffd57f81f588.png">
+ 
+ 
+
+
+
+
+
+
+
+
