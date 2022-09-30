@@ -79,11 +79,11 @@ VeriPy does automatic instantiation of sub-modules for any RTL integration tasks
 <img width="250" alt="Auto_Instantiation" src="https://user-images.githubusercontent.com/18280417/193199524-46dff2e5-aaee-4ca6-82a7-9c3d2908edb1.png">
 
 # Build Command
-User can embed a build command arguments for a particular sub-module along with the instantiation commands. In this case, “” will be added on the VeriPy run command
+User can embed a build command arguments for a particular sub-module along with the instantiation commands. This command is useful for the hierarchical build flow.
 
 <img width="350" alt="build_command" src="https://user-images.githubusercontent.com/18280417/193199925-126ff4d6-9429-463a-8a5e-aff364d25e90.png"> 
- 
-
+<br> 
+<br> 
 
 In the above example, "–hash_define_vars MATRIX_SIZE=16" will be passed to build the sub-module.
 
