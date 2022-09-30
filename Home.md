@@ -30,12 +30,12 @@ VeriPy input file *.psv or *.pv can be a mix of
 
 VeriPy performs following steps to generate a final Verilog or System Verilog file.
 
-## **Step: 1**
+### **Step: 1**
 * C-like Pre-processor that supports #define / #include / #ifdef / #ifndef / #elsif / #else. 
 * Embedded python for code generation
 * Different Plugins for code generation
 
-## **Step: 2**
+### **Step: 2**
 * Parse Verilog / System Verilog code.
 * Gather bit definition for all the assignments or input condition variables.
 * Bit definition should be used somewhere in the code for the script to grab it.
@@ -43,7 +43,7 @@ VeriPy performs following steps to generate a final Verilog or System Verilog fi
 * Parse the submodules to gather ports and parameters. 
 * Checks basic Lint
 
-## **Step: 3**
+### **Step: 3**
 * Checks all the gathered assigned variables and variables used in input conditions.
 * Auto declares module/wire/reg/logic.
 * Auto Instantiates sub-modules.
