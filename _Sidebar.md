@@ -43,5 +43,5 @@
 * [Accessing Pre-Processor #define inside Embedded Python Code:](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#accessing-pre-processor-define-inside-embedded-python-code)
 * [Accessing Verilog define inside Embedded Python Code:](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#accessing-verilog-define-inside-embedded-python-code)
 * [Accessing Verilog Parameter inside Embedded Python Code:](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#accessing-verilog-parameter-inside-embedded-python-code)
-* [Command-line loading of python code](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#loading-python-scripts-with-command-line-option)
+* [Command-line loading of python code](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#command-line-loading-of-python-code)
 * [Embedded Python Example](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#embedded-python-example)
