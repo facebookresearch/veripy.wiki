@@ -51,6 +51,11 @@ VeriPy performs following steps to generate a final Verilog or System Verilog fi
 * Executes embedded post python script.
 * Generates final Verilog / System Verilog file
 
+# **Why we need automation?**
+In general, RTL designer spends more than 30% time on mundane tasks like declarations and integration of submodules. Automations like this reduces resource needs for Integration and reduces manual errors during declaration and integration that that reduces debug time.
 
+in the following example, during the debug RTL owner identifies a need for generating a signal cond_a from a deep sub-block on the left side and use it on the right side module under different hierarchy. When we use automation, the RTL engineer simply needs to add an assign statement to generate the signal on the left side module and use that signal on the right side module. When we build RTL using the bottom-up build flow, the signal cond_a automatically populated on the left side hierarchies as an output. The same signal is populated as an input on the right hierarchies. At the top level module, these connections are automatically made.
+
+<img width="1070" alt="why_automation" src="https://user-images.githubusercontent.com/18280417/193172098-cfc87192-a48f-4350-9515-89ce39bab312.png">
 
 
