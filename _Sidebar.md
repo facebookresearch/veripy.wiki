@@ -13,6 +13,10 @@
 * [Incremental IO Generation](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#incremental-io-generation)
 
 ### [Wires \ Regs \ Logics Generation](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation) 
+* [Automated Wires Declaration (Verilog Mode)](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-wires-declaration-verilog-mode)
+* [Automated Regs Declaration (Verilog Mode)](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-regs-declaration-verilog-mode)
+* [Automated Logics Declaration (SystemVerilog Mode)](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-logics-declaration-systemverilog-mode)
+* [Limitation on Multi-Dimensional Declarations](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#limitation-on-multi-dimensional-declarations)
 
 ### [Pre Processor](https://github.com/facebookresearch/veripy/wiki/Pre-Processor)
 
