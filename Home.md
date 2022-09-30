@@ -12,7 +12,7 @@ Veripy is a python based Verilog/Systemverilog automation tool. It helps RTL des
 
 # **Input Format**
 
-<p>VeriPy input file *.psv or *.pv can be a mix of</p> 
+VeriPy input file *.psv or *.pv can be a mix of
 
 * Verilog/System Verilog <br>
 * Embedded python scripts <br>
