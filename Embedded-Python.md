@@ -43,5 +43,30 @@ Post-processing stage embedded python script has to be enclosed by the following
 * The above function inside embedded python to get the numerical value of a verilog define.
 * Only in Post Processing embedded python scripts.
 
+# Loading python scripts with command-line option
+--python command-line option for loading one or more python scripts
+*  --python <pyscr1.py> … … <pyscrN.py>
+
+These scripts can have 
+* Python variables
+* Dictionaries 
+* Functions 
+
+These variables can be used 
+* Inside an embedded python scripts.
+* Pre-processor expression checks
+
+# Embedded Python Example
+**Input:** 
+
+<img width="400" alt="Embedded_python_input" src="https://user-images.githubusercontent.com/18280417/193203664-143453b6-6523-4d3e-82cd-2435ee9dd187.png">
+
+<br> <br>
+
+**Output:** 
+
+<img width="400" alt="Embedded_python_output" src="https://user-images.githubusercontent.com/18280417/193203679-1ebcaca4-8350-43a8-87ec-c962af12329a.png">
+
+
 
 
