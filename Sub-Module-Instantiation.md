@@ -87,3 +87,15 @@ User can embed a build command arguments for a particular sub-module along with 
 
 In the above example, "–hash_define_vars MATRIX_SIZE=16" will be passed to build the sub-module.
 
+
+# Manual Instantiations
+VeriPy supports manual instances in the input *.pv or *.psv.
+* It searches the module in the search paths.
+* If the file is not found, then it skips parsing the instance.
+* It parses the manual instance connections and param overriding.
+* Auto declares those top level connections in the manual instances.
+* If the top connection has the bit definition, it uses that bit definition for declaration.
+* If the top connection does not have bit definition, it bring the bit definition from the sub module.
+
+
+
