@@ -2,7 +2,7 @@ This section describes how the automatic wire / reg / logic declaration function
 
 The user can have manual declarations in their code and VeriPy declares only the new ones in the generated *.sv or *.v file. This enables seamless migration of existing code to *.psv or *.pv
 
-## ***Automated Wires Declaration (Verilog Mode)***  
+# ***Automated Wires Declaration (Verilog Mode)***  
 
 `&Wires;` <br> 
 
@@ -10,13 +10,13 @@ The user can have manual declarations in their code and VeriPy declares only the
 * User can have manual or Force wire declarations for overriding.
 
  
-## ***Automated Regs Declaration (Verilog Mode)***  
+# ***Automated Regs Declaration (Verilog Mode)***  
 
 `&Regs; ` <br>
 * Generates reg declarations automatically by parsing the signal usage.
 * User can have manual or Force reg declarations for overriding.
 
-## ***Automated Logics Declaration (SystemVerilog Mode)***  
+# ***Automated Logics Declaration (SystemVerilog Mode)***  
  
 `&Logics; ` <br>
 * All the signals will be declared as logic.
