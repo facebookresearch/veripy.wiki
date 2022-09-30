@@ -63,17 +63,27 @@ in the following example, during the debug RTL owner identifies a need for gener
 **A System Verilog Input File Template**
 
 <img width="350" alt="Example_PSV" src="https://user-images.githubusercontent.com/18280417/193186501-74269fe3-f4c9-40aa-91a3-2ce0d5000b78.png">
+ <br> 
+ <br>
 
 **A System Verilog Input File Template**
 
 <img width="350" alt="Example_PV" src="https://user-images.githubusercontent.com/18280417/193186511-20a5264e-c658-4160-8f1f-e4d626f003b5.png">
+ <br> 
+ <br>
 
 **An Example System Verilog Input**
 
 <img width="350" alt="Sample_PSV" src="https://user-images.githubusercontent.com/18280417/193186523-d9099349-2bfe-4987-bd31-fc7d592d7f20.png">
 
+In the above example, an RTL owner writes only the logic with at least in one place, they have used the signal width which VeriPy will capture it for the declaration. The RTL owner does not declare IOs and Logic declarations. Instead, we have to use the VeriPy calls &Module (to generate module declaration) and &Logic for logic declarations.
+
+ <br> 
+ <br>
+
 **A Generated System Verilog File by VeriPy**
 
 <img width="350" alt="Sample sv" src="https://user-images.githubusercontent.com/18280417/193186530-735b9750-2023-4d01-add7-f1f32dd2b2f2.png">
-
+  
+In the generated *.sv file, the tool automatically populated the module declaration and logic declarations. It grabs the width of these signals from the logical code.
 
