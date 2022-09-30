@@ -30,11 +30,30 @@ There are two ways a module declaration can be generated.
 
 **Output:** 
 
-`module cannon_array # ( ` 
-  `parameter MATRIX_SIZE = 16,` 
-            `N_BITS = 8,` 
-            `OVERFLOW_BITS = 3` 
-`) (` 
+`module cannon_array # ( ` <br>
+  `parameter MATRIX_SIZE = 16,` <br>
+            `N_BITS = 8,` <br>
+            `OVERFLOW_BITS = 3` <br>
+`) (`  <br> <br>
+
+
+## ***Incremental IO Generation***  
+VeriPy is capable of generating input and output ports incrementally when there are manually declared ports in the input *.psv or *.pv file.
+
+`&Ports;`
+* Generates ports incrementally in module with the manual module declaration.
+* It declares ports incrementally.
+
+**Example:**  
+` module pe #(parameter N_BITS=8, OVERFLOW_BITS=3)` <br>
+  `(` <br>
+     `&Ports;` <br>
+     `input [N_BITS-1:0] in0,` <br>
+     `output logic [N_BITS-1:0] out0,` <br>
+     `output logic [2*N_BITS+OVERFLOW_BITS-1:0] mac` <br>
+   `);` <br> <br>
+
+ 
 
 
 
