@@ -6,4 +6,4 @@
 
 ### [Pre Processor](https://github.com/facebookresearch/veripy/wiki/Pre-Processor)
 
-### [Submodule Instantiation](https://github.com/facebookresearch/veripy/wiki/Auto-Instantiation)
+### [Submodule Instantiation](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation)
