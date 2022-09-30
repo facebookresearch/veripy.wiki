@@ -28,7 +28,7 @@ VeriPy input file *.psv or *.pv can be a mix of
 # **VeriPy Framework**
 <img width="1212" alt="Veripy_Framework" src="https://user-images.githubusercontent.com/18280417/193168929-51c0a10e-61a6-4937-8f98-b5cffce19176.png">
 
-VeriPy performs following steps to generate a final Verilog or System Verilog file.
+VeriPy framework has the following steps to generate a final Verilog or System Verilog file.
 
 **Step: 1**
 * C-like Pre-processor that supports #define / #include / #ifdef / #ifndef / #elsif / #else. 
