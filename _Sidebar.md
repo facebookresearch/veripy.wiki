@@ -7,3 +7,6 @@
 ### [Pre Processor](https://github.com/facebookresearch/veripy/wiki/Pre-Processor)
 
 ### [Submodule Instantiation](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation)
+
+### [Embedded Python](https://github.com/facebookresearch/veripy/wiki/Embedded-Python)
+
