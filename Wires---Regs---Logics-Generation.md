@@ -1,5 +1,7 @@
 This section describes how the automatic wire / reg / logic declaration functions work in Veripy with various hacks to modify the default behavior to achieve your desired declarations. There are two ways a module declaration can be generated.
 
+The user can have manual declarations in their code and VeriPy declares only the new ones in the generated *.sv or *.v file. This enables seamless migration of existing code to *.psv or *.pv
+
 ## ***Automated Wires Declaration (Verilog Mode)***  
 
 `&Wires;` <br> 
