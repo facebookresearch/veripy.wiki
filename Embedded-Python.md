@@ -43,7 +43,7 @@ Post-processing stage embedded python script has to be enclosed by the following
 * The above function inside embedded python to get the numerical value of a verilog define.
 * Only in Post Processing embedded python scripts.
 
-# Loading python scripts with command-line option
+# Command-line loading of python code
 --python command-line option for loading one or more python scripts
 *  --python <pyscr1.py> … … <pyscrN.py>
 
