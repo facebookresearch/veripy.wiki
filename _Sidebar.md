@@ -26,6 +26,15 @@
 * [Embedding #define in SystemVerilog code](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#embedding-define-in-systemverilog-code)
 
 ### [Submodule Instantiation](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation)
+* [Various Commands for Auto Instantiation](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#various-commands-for-auto-instantiation)
+* [&BeginInstance](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#begininstance)
+* [&BuildCommand](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#buildcommand)
+* [&Param](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#param)
+* [&Connect](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#connect)
+* [&EndInstance;](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#endinstance)
+* [Example](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#example)
+* [Build Command](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#build-command)
+* [Manual Instantiations](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#manual-instantiations)
 
 ### [Embedded Python](https://github.com/facebookresearch/veripy/wiki/Embedded-Python)
 * [Embedded Python – Pre Processing Stage](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#embedded-python--pre-processing-stage)
