@@ -57,3 +57,6 @@
 * [&SyncReset](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#syncreset)
 * [Async Reset Example](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#async-reset-example)
 * [Sync Reset Example](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#sync-reset-example)
+
+### [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
+
