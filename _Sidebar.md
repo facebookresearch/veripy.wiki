@@ -43,7 +43,7 @@
 * [Command-line loading of python code](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#command-line-loading-of-python-code)
 * [Embedded Python Example](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#embedded-python-example)
 
-[Force Commands](https://github.com/facebookresearch/veripy/wiki/Force-Commands)
+### [Force Commands](https://github.com/facebookresearch/veripy/wiki/Force-Commands)
 * [&Force width](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force-width)
 * [&Force depth](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force-depth)
 * [&Force internal](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force--internal)
