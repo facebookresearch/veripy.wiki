@@ -6,7 +6,7 @@ VeriPy has the capability to auto-generate the code for asynchronous or synchron
 `&BeginNegedge; ` <br> 
 `&EndNegedge;`
 
-# Handling Multiple Clock and Reset Design
+# Handling Design with Multiple Clocks/Resets
 For a design with multiple clocks, RTL owner can use these commands to change the clock/reset context dynamically through out the code.
 
 # &Clock
