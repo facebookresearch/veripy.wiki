@@ -51,7 +51,7 @@
 * [&Force wire/reg/logic/output/input](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force-wirereglogicoutputinput)
 
 ### [Auto Reset Code Generation](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation)
-* [Handling Design with Multiple Clock/Reset](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#handling-design-with-multiple-clocksresets)
+* [Handling Design with Multiple Clocks/Resets](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#handling-design-with-multiple-clocksresets)
 * [&Clock](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#clock)
 * [&AsyncReset](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#asyncreset)
 * [&SyncReset](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#syncreset)
