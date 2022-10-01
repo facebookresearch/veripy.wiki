@@ -79,7 +79,7 @@ in the following example, during the debug RTL owner identifies a need for gener
 In the above example, an RTL owner writes only the logic with at least in one place, they have used the signal width which VeriPy will capture it for the declaration. The RTL owner does not declare IOs and Logic declarations. Instead, we have to use the VeriPy calls &Module (to generate module declaration) and &Logic for logic declarations.
 
  <br> 
- <br>
+
 
 **A Generated System Verilog File by VeriPy**
 
