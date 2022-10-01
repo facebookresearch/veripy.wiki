@@ -1,0 +1,1 @@
+VeriPy supports SPEC flow that enables RTL owner to define custom interfaces specification and definition. These interfaces can be used in the module definition to populate module input/output ports. VeriPy errors out if new ports pop up at top level that is not part of the module spec. This reduces build breaks due to unnecessary ports pop up from lower level blocks.
