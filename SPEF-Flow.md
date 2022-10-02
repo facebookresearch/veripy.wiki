@@ -4,7 +4,8 @@ VeriPy supports SPEC flow that enables RTL owner to define custom interfaces spe
 
 * YAML format
 * Interface Type name
-* Port direction is for IN direction
+* The default port direction is IN direction
+* If the interface is used as an OUT in the module def, the port direction will be reversed in the generated module.
 
 **ARGS:** <br>
 * List of arguments to be passed from interface definition file. 
@@ -15,21 +16,37 @@ VeriPy supports SPEC flow that enables RTL owner to define custom interfaces spe
 **OUTPUTS:** <br>
 * Output ports list
 
-The following is an spec example for a DVS (data-valid-stall) bus.
+# Interface Definition Format
+
+<img width="771" alt="spec_flow_interface_def_example" src="https://user-images.githubusercontent.com/18280417/193439774-986c62d8-1b5b-491a-ba92-87de5d80e88d.png">
+
+The following is a spec example for a DVS (data-valid-stall) bus.
 
 <img width="598" alt="spec_flow_if_spec" src="https://user-images.githubusercontent.com/18280417/193437769-e855d0db-46be-4a16-a241-b1ff48c99e99.png"> 
 
- 
-The following is an example on how a new interface is instanced using name based arguments passing. In this method, each argument value is passed with ARG_NAME and VALUE concatenated with =.
+<br> 
+
+
+The following example shows how a new interface is instanced using name based arguments passing. In this method, each argument value is passed with ARG_NAME and VALUE concatenated with =.
 
 <img width="397" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
  
-
-The following is an example on how a new interface is instanced using positional arguments passing. In this mode, the user need to pass the arguments in the order the arguments are specified in the interface specification.
+<br> 
+In the above example, 
+* DVS is the interface spec. The flow looks for interface spec for DVS in all the interface.spec files.
+* <PREFIX> in the spec is replaced with sch2fil_
+* <INTERFACE_NAME_LC> is replaced with lower case of sch2fil
+* <PACKAGE> is an argument and will be replaced with [31:0]
+ 
+The following example shows how a new interface is instanced using positional arguments passing. In this mode, the user need to pass the arguments in the order the arguments are specified in the interface specification.
 
 <img width="259" alt="spec_flow_if_def_call" src="https://user-images.githubusercontent.com/18280417/193437768-c8e80f5c-37a6-44d7-8cb1-7eee7699c7fa.png"> 
+ 
 
-
-
+In the above example, 
+* DVS is the interface spec. The flow looks for interface spec for DVS in all the interface.spec files.
+* <PREFIX> in the spec is replaced with sch2fil_
+* <INTERFACE_NAME_LC> is replaced with lower case of sch2fil
+* <PACKAGE> is an argument and will be replaced with [127:0]
 
 
