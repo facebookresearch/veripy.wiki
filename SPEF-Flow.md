@@ -69,3 +69,32 @@ In the above example,
 
 <img width="230" alt="spec_flow_module_def_example" src="https://user-images.githubusercontent.com/18280417/193441786-16ec50b8-913e-4373-9b96-98d84d44a0b3.png">
 
+<br> <br>
+
+
+<img width="666" alt="spec_interfaces_spec" src="https://user-images.githubusercontent.com/18280417/193441923-0cd60662-1027-4c20-8af4-cfe23ad63900.png">
+
+
+<br> <br>
+
+<img width="314" alt="spec_interfaces_def" src="https://user-images.githubusercontent.com/18280417/193441955-d2bfb42f-7d35-4d6a-bffc-89e83b986444.png">
+
+
+<br> <br>
+
+<img width="407" alt="spec_module_def" src="https://user-images.githubusercontent.com/18280417/193441964-77a4aa69-b3c9-47bf-b839-6720ba4e6019.png">
+
+
+<br> <br>
+
+<img width="199" alt="spec_module_psv" src="https://user-images.githubusercontent.com/18280417/193441974-d324f62a-768c-4e0e-8302-8ec45a741f09.png">
+
+
+<br> <br>
+
+<img width="336" alt="spec_generated_sv" src="https://user-images.githubusercontent.com/18280417/193441980-937ac44a-b979-41dc-b115-d2eb4b526c95.png">
+
+
+
+
+
