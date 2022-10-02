@@ -93,7 +93,7 @@ In the above example,
 
 <br> <br>
 
-<img width="336" alt="spec_generated_sv" src="https://user-images.githubusercontent.com/18280417/193441980-937ac44a-b979-41dc-b115-d2eb4b526c95.png">
+<img width="450" alt="spec_generated_sv" src="https://user-images.githubusercontent.com/18280417/193441980-937ac44a-b979-41dc-b115-d2eb4b526c95.png">
 
 
 
