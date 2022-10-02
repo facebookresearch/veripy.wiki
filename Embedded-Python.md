@@ -7,8 +7,8 @@ This is useful for configurable or scalable code generation. The tool captures t
 
 # Embedded Python – Pre Processing Stage
 Pre processing stage embedded python script has to be enclosed by the following constructs.
-> `&PythonBegin;` <br> 
-> `&PythonEnd;`  <br> 
+**`&PythonBegin;`** <br> 
+**`&PythonEnd;`**  <br> 
 * The user can access all the #defines values in the embedded script.
 * If needed, we can add loading System Verilog packages or include files etc.
 * User can generate Verilog or system Verilog code or generate Instantiation commands.
@@ -16,8 +16,8 @@ Pre processing stage embedded python script has to be enclosed by the following 
 
 # Embedded Python – Post Processing Stage
 Post-processing stage embedded python script has to be enclosed by the following constructs
-> `&PythonPostBegin;` <br> 
-> `&PythonPostEnd;` <br> 
+**`&PythonPostBegin;`** <br> 
+**`&PythonPostEnd;`** <br> 
 
 * The user can access all the `#define / `define / parameter` values in the embedded script.
 * Can access Interface and Module spec as well.
@@ -27,25 +27,28 @@ Post-processing stage embedded python script has to be enclosed by the following
 # Accessing Macros/Parameters
 ### **Accessing Pre-Processor #define inside Embedded Python Code:**
 
-`self.get_hash_defval(“<hash_define>”)` <br>
+**`self.get_hash_defval(“<hash_define>”)`** <br>
 * The above function inside embedded python to get the numerical value of a #define.
 
 ### **Accessing Verilog define inside Embedded Python Code:**
 
-`self.get_tick_defval(“<tick_define_name>”)` <br>
+**`self.get_tick_defval(“<tick_define_name>”)`** <br>
 * The above function inside embedded python to get the numerical value of a verilog define.
 * Only in Post Processing embedded python scripts.
 
 
 ### **Accessing Verilog Parameter inside Embedded Python Code:**
 
-`self.get_paramval(“<parameter_name>”)` <br>
+**`self.get_paramval(“<parameter_name>”)`** <br>
 * The above function inside embedded python to get the numerical value of a verilog define.
 * Only in Post Processing embedded python scripts.
 
 # Command-line loading of python code
---python command-line option for loading one or more python scripts
-*  --python <pyscr1.py> … … <pyscrN.py>
+**`--python`** command-line option for loading one or more python scripts
+
+**Example:**
+
+**`--python <pyscr1.py> … … <pyscrN.py>`**
 
 These scripts can have 
 * Python variables
@@ -66,7 +69,4 @@ These variables can be used
 **Output:** 
 
 <img width="400" alt="Embedded_python_output" src="https://user-images.githubusercontent.com/18280417/193203679-1ebcaca4-8350-43a8-87ec-c962af12329a.png">
-
-
-
 
