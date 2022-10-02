@@ -69,4 +69,4 @@
 
 ## [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
 
-
+## [Misc. Commands](https://github.com/facebookresearch/veripy/wiki/Misc.-Commands)
