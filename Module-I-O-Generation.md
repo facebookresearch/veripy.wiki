@@ -5,14 +5,14 @@ There are two ways a module declaration can be generated.
 
 # ***Automated Module Declaration*** 
 
-`&Module;` 
+**`&Module;`**
 
 * Generates module declaration automatically
  
 
 # ***Spec Flow Based Module Declaration*** 
 
-`&ModuleDef; ` 
+**`&ModuleDef; `**
 
 * Generates module declaration from the Spec Flow
 * Checks with the module specification and reports error for missing port or any additional port generated
@@ -20,13 +20,13 @@ There are two ways a module declaration can be generated.
 
 # ***Module Declaration with Params*** 
  
-`&Module(<PARAMS>);` 
+**`&Module(<PARAMS>);`**
 * <PARAMS> option allows user to add parameters as part of module definition.
 * Supports multi-line param declaration in the &Module.
 
 **Example:** 
 
-`&Module(parameter MATRIX_SIZE=16, N_BITS=8, OVERFLOW_BITS=3);`
+**`&Module(parameter MATRIX_SIZE=16, N_BITS=8, OVERFLOW_BITS=3);`**
 
 **Output:** 
 
@@ -40,7 +40,7 @@ There are two ways a module declaration can be generated.
 # ***Incremental IO Generation***  
 VeriPy is capable of generating input and output ports incrementally when there are manually declared ports in the input *.psv or *.pv file.
 
-`&Ports;`
+**`&Ports;`**
 * Generates ports incrementally in module with the manual module declaration.
 * It declares ports incrementally.
 
@@ -54,15 +54,3 @@ VeriPy is capable of generating input and output ports incrementally when there 
    `);` <br> <br>
 
  
-
-
-
-
-
-
-
-
-
-
-
-
