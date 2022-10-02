@@ -60,11 +60,13 @@
 * [Async Reset Example](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#async-reset-example)
 * [Sync Reset Example](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#sync-reset-example)
 
-## [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
-
 ## [SPEF Flow](https://github.com/facebookresearch/veripy/wiki/SPEF-Flow)
 * [Interface Specification Format](https://github.com/facebookresearch/veripy/wiki/SPEF-Flow#interface-specification-format)
 * [Interface Definition Format](https://github.com/facebookresearch/veripy/wiki/SPEF-Flow#interface-definition-format)
 * [Module Definition Format](https://github.com/facebookresearch/veripy/wiki/SPEF-Flow#module-definition-format)
 * [An example for SPEC Flow](https://github.com/facebookresearch/veripy/wiki/SPEF-Flow#an-example-for-spec-flow)
+
+
+## [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
+
 
