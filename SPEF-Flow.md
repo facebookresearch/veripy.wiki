@@ -15,13 +15,17 @@ VeriPy supports SPEC flow that enables RTL owner to define custom interfaces spe
 **OUTPUTS:** <br>
 * Output ports list
 
-
-
-<img width="259" alt="spec_flow_if_def_call" src="https://user-images.githubusercontent.com/18280417/193437768-c8e80f5c-37a6-44d7-8cb1-7eee7699c7fa.png"> 
- 
+The following is an spec example for a DVS (data-valid-stall) bus.
 
 <img width="598" alt="spec_flow_if_spec" src="https://user-images.githubusercontent.com/18280417/193437769-e855d0db-46be-4a16-a241-b1ff48c99e99.png"> 
+
  
+The following is how a new interfaces instanced using the above interface specification.
+
+<img width="259" alt="spec_flow_if_def_call" src="https://user-images.githubusercontent.com/18280417/193437768-c8e80f5c-37a6-44d7-8cb1-7eee7699c7fa.png"> 
+
+ 
+The following is how that interfaces called in a module definition.
 
 <img width="397" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
  
