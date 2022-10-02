@@ -17,7 +17,8 @@ The following constructs from System Verilog is not supported by VeriPy.
 
 * System Verilog Interfaces
 
-* Packed Arrays / Muti-dimensional Arrays
+* Packed Arrays / Muti-dimensional Arrays 
+
 Currently the tool does not parse dimensional or packed arrays.
 These have to be declared manually or using &Force commands.
 
