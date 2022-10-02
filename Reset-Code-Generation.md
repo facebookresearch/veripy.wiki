@@ -1,25 +1,25 @@
 VeriPy has the capability to auto-generate the code for asynchronous or synchronous reset logic. The user has an option to reset all the bits to 0, 1 or a known value. The reset value has to be mentioned once in one of the assignments as below.
 
-`&BeginPosedge; ` <br> 
-`&EndPosedge;`
+**`&BeginPosedge;`** <br> 
+**`&EndPosedge;`**
 
-`&BeginNegedge; ` <br> 
-`&EndNegedge;`
+**`&BeginNegedge;`** <br> 
+**`&EndNegedge;`**
 
 # Handling Design with Multiple Clocks/Resets
 For a design with multiple clocks, RTL owner can use these commands to change the clock/reset context dynamically through out the code.
 
 # &Clock
-`&Clock   <clock_name>;`
+**`&Clock   <clock_name>;`**
 * The default name is “clk”. 
 
 # &AsyncReset
-`&AsyncReset   <async_reset_name>;`
+**`&AsyncReset   <async_reset_name>;`**
 * By default, it uses areset_n. 
 * Async is the default reset mode.
 
 # &SyncReset
-`&SyncReset   <sync_reset_name>;`
+**`&SyncReset   <sync_reset_name>;`**
 * By default, it uses reset_n. 
 
 # Async Reset Example
