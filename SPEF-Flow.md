@@ -2,58 +2,59 @@ VeriPy supports SPEC flow that enables RTL owner to define custom interfaces spe
 
 There are 3 types of files needed for the SPEC Flow.
 * Interface Specification File(s): details of the input and output ports with necessary arguments
-* Interface Definition File(s): has the instance(s) of interface spec with interface name and arguements
+* Interface Definition File(s): has the instance(s) of interface spec with interface name and arguments
 * Module Definition File(s): has the list of interfaces that is part of the module to generate all the input and output ports
 
 
 # Interface Specification Format
+<img width="500" alt="spec_flow_interface_spec" src="https://user-images.githubusercontent.com/18280417/193467250-5ef9ff07-8bb5-47bc-9291-229a076c9714.png">
 
-* YAML format
-* Interface Type name
-* The default port direction is IN direction
-* If the interface is used as an OUT in the module def, the port direction will be reversed in the generated module.
+<br>
+The following are the standard keywords in a spec format. 
 
-**ARGS:** <br>
-* List of arguments to be passed from interface definition file. 
+* PREFIX 
+* SUFFIX 
+* INTERFACE_NAME_LC 
+* INTERFACE_NAME_UC 
 
-**INPUTS:** <br>
-* Input ports list 
 
-**OUTPUTS:** <br>
-* Output ports list
-
-# Interface Definition Format
-<img width="700" alt="spec_flow_interface_def" src="https://user-images.githubusercontent.com/18280417/193466675-e8ed4bee-b70d-4dda-91ca-5c15922e2366.png">
-
- <br> 
+<br> 
 
 The following is a spec example for a DVS (data-valid-stall) bus.
 
 <img width="450" alt="spec_flow_if_spec" src="https://user-images.githubusercontent.com/18280417/193437769-e855d0db-46be-4a16-a241-b1ff48c99e99.png"> 
 
+<br>
+
+# Interface Definition Format
+<img width="700" alt="spec_flow_interface_def" src="https://user-images.githubusercontent.com/18280417/193466675-e8ed4bee-b70d-4dda-91ca-5c15922e2366.png">
+
 <br> 
 
 The following example shows how a new interface is instanced using name based arguments passing. In this method, each argument value is passed with ARG_NAME and VALUE concatenated with =.
 
-<img width="250" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
- 
+<br>
+
+<img width="200" alt="spec_flow_if_def_call" src="https://user-images.githubusercontent.com/18280417/193437768-c8e80f5c-37a6-44d7-8cb1-7eee7699c7fa.png"> 
+
 <br> 
 In the above example, 
+
 * DVS is the interface spec. The flow looks for interface spec for DVS in all the interface.spec files.
-* <PREFIX> in the spec is replaced with sch2fil_
-* <INTERFACE_NAME_LC> is replaced with lower case of sch2fil
-* <PACKAGE> is an argument and will be replaced with [31:0]
+
+* PREFIX or SUFFIX in the spec is replaced with the list as specified in PREFIX_ITER or SUFFIX_ITER in the module definition 
+
+* INTERFACE_NAME_LC is replaced with lower case of sch2fil
+
+* PACKAGE is an argument and will be replaced with [31:0]
+
  
 The following example shows how a new interface is instanced using positional arguments passing. In this mode, the user need to pass the arguments in the order the arguments are specified in the interface specification.
 
-<img width="200" alt="spec_flow_if_def_call" src="https://user-images.githubusercontent.com/18280417/193437768-c8e80f5c-37a6-44d7-8cb1-7eee7699c7fa.png"> 
- 
+<img width="250" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
 
-In the above example, 
-* DVS is the interface spec. The flow looks for interface spec for DVS in all the interface.spec files.
-* <PREFIX> in the spec is replaced with sch2fil_
-* <INTERFACE_NAME_LC> is replaced with lower case of sch2fil
-* <PACKAGE> is an argument and will be replaced with [127:0]
+
+In the above example for name based arguments, the flow splits each argument with = and replaces the LHS with RHS values.
 
 # Module Definition Format
 
