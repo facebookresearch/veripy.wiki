@@ -26,7 +26,7 @@ VeriPy has an in-built pre-processor similar to C language that enables configur
 
 # ***Un-Define a Pre-Processor Macro*** 
 
-`#undef   <MACRO_NAME>`
+**`#undef   <MACRO_NAME>`**
 * Undefines a macro.
  
 # \#ifdef / \#ifndef / \#elif / \#else / \#endif 
