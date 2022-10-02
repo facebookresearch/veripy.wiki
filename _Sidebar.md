@@ -1,4 +1,6 @@
-### [Home](https://github.com/facebookresearch/veripy/wiki)
+# Table of Contents
+
+## [Home](https://github.com/facebookresearch/veripy/wiki)
 * [Introduction](https://github.com/facebookresearch/veripy/wiki#introduction)
 * [Input Format](https://github.com/facebookresearch/veripy/wiki#input-format)
 * [Basic Operation](https://github.com/facebookresearch/veripy/wiki#basic-operation)
@@ -6,13 +8,13 @@
 * [Why we need automation?](https://github.com/facebookresearch/veripy/wiki#why-we-need-automation)
 * [Templates & Examples](https://github.com/facebookresearch/veripy/wiki#templates--examples)
 
-### [Module I O Generation](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation) 
+## [Module I O Generation](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation) 
 * [Auto Module Declaration](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#automated-module-declaration)
 * [Spec Flow Based Module Declaration](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#spec-flow-based-module-declaration)
 * [Module Declaration with Params](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#module-declaration-with-params)
 * [Incremental IO Generation](https://github.com/facebookresearch/veripy/wiki/Module-I-O-Generation#incremental-io-generation)
 
-### [Wires \ Regs \ Logics Generation](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation) 
+## [Wires \ Regs \ Logics Generation](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation) 
 * [Auto Wires Declaration](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-wires-declaration-verilog-mode)
 * [Auto Regs Declaration](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-regs-declaration-verilog-mode)
 * [Auto Logics Declaration](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-logics-declaration-systemverilog-mode)
