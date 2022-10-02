@@ -72,6 +72,8 @@
 * [Command Line Stub Generation](https://github.com/facebookresearch/veripy/wiki/Stub-Generation#command-line-stub-generation)
 * [Sample stub generation commands](https://github.com/facebookresearch/veripy/wiki/Stub-Generation#sample-stub-generation-commands)
 
+## [Memory Wrapper Generation](https://github.com/facebookresearch/veripy/wiki/Memory-Wrapper-Generation)
+
 ## [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
 
 ## [Misc. Commands](https://github.com/facebookresearch/veripy/wiki/Misc.-Commands)
