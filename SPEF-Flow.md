@@ -1,5 +1,11 @@
 VeriPy supports SPEC flow that enables RTL owner to define custom interfaces specification and definition. These interfaces can be used in a module definition to populate module input/output ports. VeriPy errors out if new ports pop up at top level that is not part of the module spec. This reduces build breaks due to unnecessary ports pop up from lower level blocks. With SPEC Flow, we can easily build the skeleton of a project and quickly enable bottom-up build flow.
 
+There are 3 types of files needed for the SPEC Flow.
+* Interface Specification File(s): details of the input and output ports with necessary arguments
+* Interface Definition File(s): has the instance(s) of interface spec with interface name and arguements
+* Module Definition File(s): has the list of interfaces that is part of the module to generate all the input and output ports
+
+
 # Interface Specification Format
 
 * YAML format
@@ -18,18 +24,18 @@ VeriPy supports SPEC flow that enables RTL owner to define custom interfaces spe
 
 # Interface Definition Format
 
-<img width="771" alt="spec_flow_interface_def_example" src="https://user-images.githubusercontent.com/18280417/193439774-986c62d8-1b5b-491a-ba92-87de5d80e88d.png">
+<img width="550" alt="spec_flow_interface_def_example" src="https://user-images.githubusercontent.com/18280417/193439774-986c62d8-1b5b-491a-ba92-87de5d80e88d.png">
 
 The following is a spec example for a DVS (data-valid-stall) bus.
 
-<img width="598" alt="spec_flow_if_spec" src="https://user-images.githubusercontent.com/18280417/193437769-e855d0db-46be-4a16-a241-b1ff48c99e99.png"> 
+<img width="450" alt="spec_flow_if_spec" src="https://user-images.githubusercontent.com/18280417/193437769-e855d0db-46be-4a16-a241-b1ff48c99e99.png"> 
 
 <br> 
 
 
 The following example shows how a new interface is instanced using name based arguments passing. In this method, each argument value is passed with ARG_NAME and VALUE concatenated with =.
 
-<img width="397" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
+<img width="350" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
  
 <br> 
 In the above example, 
