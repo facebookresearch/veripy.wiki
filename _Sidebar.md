@@ -20,14 +20,14 @@
 * [Auto Logics Declaration](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#automated-logics-declaration-systemverilog-mode)
 * [Limitation on Multi-Dimensional Declarations](https://github.com/facebookresearch/veripy/wiki/Wires-%5C--Regs-%5C--Logics-Generation#limitation-on-multi-dimensional-declarations)
 
-### [Pre Processor](https://github.com/facebookresearch/veripy/wiki/Pre-Processor)
+## [Pre Processor](https://github.com/facebookresearch/veripy/wiki/Pre-Processor)
 * [Pre-Processor Macro Definition](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#pre-processor-macro-definition)
 * [Un-Define a Pre-Processor Macro](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#un-define-a-pre-processor-macro)
 * [#ifdef / #ifndef / #elif / #else / #endif](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#ifdef--ifndef--elif--else--endif)
 * [Pre-Processor Examples](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#pre-processor-examples)
 * [Embedding #define in SystemVerilog code](https://github.com/facebookresearch/veripy/wiki/Pre-Processor#embedding-define-in-systemverilog-code)
 
-### [Submodule Instantiation](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation)
+## [Submodule Instantiation](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation)
 * [Various Commands for Auto Instantiation](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#various-commands-for-auto-instantiation)
 * [&BeginInstance](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#begininstance)
 * [&BuildCommand](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#buildcommand)
@@ -38,21 +38,21 @@
 * [Build Command](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#build-command)
 * [Manual Instantiations](https://github.com/facebookresearch/veripy/wiki/Sub-Module-Instantiation#manual-instantiations)
 
-### [Embedded Python](https://github.com/facebookresearch/veripy/wiki/Embedded-Python)
+## [Embedded Python](https://github.com/facebookresearch/veripy/wiki/Embedded-Python)
 * [Embedded Python – Pre Processing Stage](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#embedded-python--pre-processing-stage)
 * [Embedded Python – Post Processing Stage](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#embedded-python--post-processing-stage)
 * [Accessing Macros/Parameters](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#accessing-macrosparameters)
 * [Command-line loading of python code](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#command-line-loading-of-python-code)
 * [Embedded Python Example](https://github.com/facebookresearch/veripy/wiki/Embedded-Python#embedded-python-example)
 
-### [Force Commands](https://github.com/facebookresearch/veripy/wiki/Force-Commands)
+## [Force Commands](https://github.com/facebookresearch/veripy/wiki/Force-Commands)
 * [&Force width](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force-width)
 * [&Force depth](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force-depth)
 * [&Force internal](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force--internal)
 * [&Force bind](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force--bind)
 * [&Force wire/reg/logic/output/input](https://github.com/facebookresearch/veripy/wiki/Force-Commands#force-wirereglogicoutputinput)
 
-### [Auto Reset Code Generation](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation)
+## [Auto Reset Code Generation](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation)
 * [Handling Design with Multiple Clocks/Resets](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#handling-design-with-multiple-clocksresets)
 * [&Clock](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#clock)
 * [&AsyncReset](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#asyncreset)
@@ -60,5 +60,5 @@
 * [Async Reset Example](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#async-reset-example)
 * [Sync Reset Example](https://github.com/facebookresearch/veripy/wiki/Auto-Reset-Code-Generation#sync-reset-example)
 
-### [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
+## [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
 
