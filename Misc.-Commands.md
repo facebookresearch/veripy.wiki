@@ -2,29 +2,29 @@ We have few commands that are useful to disable several VeriPy function dynamica
 
 <br>
 
-`&BeginSkipifdef;` 
+**`&BeginSkipifdef;` **
 
-`&EndSkipifdef;`
+**`&EndSkipifdef;`**
 * Skips Verilog ifdef parsing. 
 * Useful in expanding multiple instantiation configurations with `ifdef. 
 
 <br>
 
-`&BeginSkip;` 
+**`&BeginSkip;` **
 
-`&EndSkip;`
+**`&EndSkip;`**
 * Skips Code Generation and Verilog Parsing.
 
 <br>
 
-`&ParserOff;`
+**`&ParserOff;`**
 
-`&ParserOn;`
+**`&ParserOn;`**
 * Skips only Verilog Parsing.
 
 <br>
 
-`&Depend <external_target>;`
+**`&Depend <external_target>;`**
 * User can embed external target as a dependency in *.psv / *.pv.
 * This will be added as a buck/make dependency in the generated TARGETS/makefile.inc file.
 
