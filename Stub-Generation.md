@@ -47,14 +47,7 @@ We can generated stubs from *.psv or *.pv or *.sv or *.v using the command line 
 * Generates from *.v / *.sv / *.pv / *.psv
 
 **Run Command:**
-`python veripy.py  <input_file> -stub  -output  <output_file>`
-
-# Sample stub generation commands
-`cd   veripy/demo/stubs `
-
-`buck   build   //infra_asic_fpga/common/tools/veripy:veripy`
-
-<br>
+**`python veripy.py  <input_file> -stub  -output  <output_file>`**
 
 
 # Stub Template with RTL Code
@@ -68,28 +61,28 @@ We can generated stubs from *.psv or *.pv or *.sv or *.v using the command line 
 
 
 ## Stub generation from *.sv or *.v
-`veripy.py pyramid_gen_drive0andz.v --stub --format verilog --output pyramid_gen_stub0andz_stub.v`
+**`veripy.py pyramid_gen_drive0andz.v --stub --format verilog --output pyramid_gen_stub0andz_stub.v`**
 
-`veripy.py pyramid_gen_drive0.v --stub --format verilog --output pyramid_gen_stub0_stub.v`
+**`veripy.py pyramid_gen_drive0.v --stub --format verilog --output pyramid_gen_stub0_stub.v`**
 
-`veripy.py pyramid_gen_drivez.v --stub --format verilog --output pyramid_gen_stubz_stub.v`
+**`veripy.py pyramid_gen_drivez.v --stub --format verilog --output pyramid_gen_stubz_stub.v`**
 
 <br>
 
 ## Stub generation from *.pv or *.psv
-`veripy.py pyramid_gen_drive0andz.pv --include ./libs/  --format verilog --stub --output pyramid_gen_drive0andz_stub.v`
+**`veripy.py pyramid_gen_drive0andz.pv --include ./libs/  --format verilog --stub --output pyramid_gen_drive0andz_stub.v`**
 
-`veripy.py pyramid_gen_drive0.pv --include ./libs/  --format verilog --stub --output pyramid_gen_drive0_stub.v`
+**`veripy.py pyramid_gen_drive0.pv --include ./libs/  --format verilog --stub --output pyramid_gen_drive0_stub.v`**
 
-`veripy.py pyramid_gen_drivez.pv --include ./libs/  --format verilog --stub --output pyramid_gen_drivez_stub.v`
+**`veripy.py pyramid_gen_drivez.pv --include ./libs/  --format verilog --stub --output pyramid_gen_drivez_stub.v`**
 
 <br>
 
 ## Drive0 or DriveZ generation in *.pv or *.psv
-`veripy.py pyramid_gen_drive0andz.pv --include ./libs/  --format verilog --output pyramid_gen_drive0andz_ifdef.v`
+**`veripy.py pyramid_gen_drive0andz.pv --include ./libs/  --format verilog --output pyramid_gen_drive0andz_ifdef.v`**
 
-`veripy.py pyramid_gen_drive0.pv --include ./libs/  --format verilog --output pyramid_gen_drive0_ifdef.v`
+**`veripy.py pyramid_gen_drive0.pv --include ./libs/  --format verilog --output pyramid_gen_drive0_ifdef.v`**
 
-`veripy.py pyramid_gen_drivez.pv --include ./libs/  --format verilog --output pyramid_gen_drivez_ifdef.v`
+**`veripy.py pyramid_gen_drivez.pv --include ./libs/  --format verilog --output pyramid_gen_drivez_ifdef.v`**
 
 
