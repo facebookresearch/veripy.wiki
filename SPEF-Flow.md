@@ -67,5 +67,5 @@ In the above example,
 
 <br> <br>
 
+<img width="230" alt="spec_flow_module_def_example" src="https://user-images.githubusercontent.com/18280417/193441786-16ec50b8-913e-4373-9b96-98d84d44a0b3.png">
 
-<img width="250" alt="spec_flow_module_def_example" src="https://user-images.githubusercontent.com/18280417/193441186-1aa92800-5a57-4666-9c09-48456e4797b9.png">
