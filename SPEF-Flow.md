@@ -23,14 +23,9 @@ There are 3 types of files needed for the SPEC Flow.
 * Output ports list
 
 # Interface Definition Format
+<img width="700" alt="spec_flow_interface_def" src="https://user-images.githubusercontent.com/18280417/193466675-e8ed4bee-b70d-4dda-91ca-5c15922e2366.png">
 
-<img width="550" alt="spec_flow_interface_def_example" src="https://user-images.githubusercontent.com/18280417/193439774-986c62d8-1b5b-491a-ba92-87de5d80e88d.png">
- 
  <br> 
-
-
-<img width="600" alt="spec_flow_interface_def2" src="https://user-images.githubusercontent.com/18280417/193440817-0f33fb2c-155c-4576-9ca4-c848b9bc36c8.png">
-
 
 The following is a spec example for a DVS (data-valid-stall) bus.
 
@@ -38,10 +33,9 @@ The following is a spec example for a DVS (data-valid-stall) bus.
 
 <br> 
 
-
 The following example shows how a new interface is instanced using name based arguments passing. In this method, each argument value is passed with ARG_NAME and VALUE concatenated with =.
 
-<img width="350" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
+<img width="250" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
  
 <br> 
 In the above example, 
@@ -52,7 +46,7 @@ In the above example,
  
 The following example shows how a new interface is instanced using positional arguments passing. In this mode, the user need to pass the arguments in the order the arguments are specified in the interface specification.
 
-<img width="259" alt="spec_flow_if_def_call" src="https://user-images.githubusercontent.com/18280417/193437768-c8e80f5c-37a6-44d7-8cb1-7eee7699c7fa.png"> 
+<img width="200" alt="spec_flow_if_def_call" src="https://user-images.githubusercontent.com/18280417/193437768-c8e80f5c-37a6-44d7-8cb1-7eee7699c7fa.png"> 
  
 
 In the above example, 
@@ -71,7 +65,7 @@ In the above example,
 
 <br> <br>
 
-# PREFIX_ITER Option in Module Definition
+# Multi-instance of a interface with prefix/suffix
 
 
 
