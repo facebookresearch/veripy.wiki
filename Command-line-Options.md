@@ -49,3 +49,24 @@ VeriPy has many command-line options to load different input files and modify th
                   --gen_filelist
 
                   --debug
+
+## Description of different command-line options
+
+`--include <inc_dir> …`
+* Optional include directory to search for 
+* Sub-modules
+* Include / Package files
+* SPEC files
+* You can add multiple directories with this option
+* It picks the file from first occurring in the search.
+
+
+`--package <sv_package_file>  …`
+* Option to load SystemVerilog package file from command line.
+* Loads the same set of package files for the sub-module instantiation.
+
+
+`--output <output_file_name>`
+* By default the output file will be <module_name>.v/sv
+* User can override the name with this option
+
