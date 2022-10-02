@@ -1,4 +1,4 @@
-**`&Force `**commands are useful to override the default behavior of VeriPy. 
+**`&Force`** commands are useful to override the default behavior of VeriPy. 
 * Force an internal signal to be an output port.
 * Force an output port to be an internal wire/reg/logic.
 * If the tool generates the declaration width wrongly
