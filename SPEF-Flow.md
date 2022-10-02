@@ -86,24 +86,49 @@ There are three components in a module definition.
 
 <img width="666" alt="spec_interfaces_spec" src="https://user-images.githubusercontent.com/18280417/193441923-0cd60662-1027-4c20-8af4-cfe23ad63900.png">
 
-<br> <br>
+In the above example for an interface specification, there are two buses DVS and BLOCK_CSR. Each interface specification has three sections.
+
+**ARGS:**
+* List of arguments that is part of this bus specification
+* It can be optional. If there is no arguments for a particular spec, this section can be empty.
+
+**INPUTS:**
+* This list contains all the input ports for a bus.
+* This port direction will be declared in the module if this interface is used in the **IN** section of module definition.
+* If an interfaces is listed as **OUT** in a module definition, all these input ports will be reversed as an output ports.
+
+**OUTPUTS:**
+* This list contains all the output ports for a bus.
+* This port direction will be declared in the module if this interface is used in the **IN** section of module definition.
+* If an interfaces is listed as **OUT** in a module definition, all these output ports will be reversed as an input ports.
+
+<br>
 
 <img width="314" alt="spec_interfaces_def" src="https://user-images.githubusercontent.com/18280417/193441955-d2bfb42f-7d35-4d6a-bffc-89e83b986444.png">
 
-<br> <br>
+The above is an example for a interface definition file in YAML format. It has all the interfaces that are referring the interface type from the specification. The arguments can be passed either position based or name based.
+
+<br>
 
 <img width="377" alt="spec_flow_module_def_example" src="https://user-images.githubusercontent.com/18280417/193468176-23d7f40c-f68b-4302-945d-57267c1e93ee.png">
 
-<br> <br>
+The above is an example for a module definition file. A module definition file can have one or more modules. For each item in either **IN** or **OUT** section, the flow looks for this interface in the interface definition. If it does not find, it declares as a standalone wire or logic based on verilog or system verilog mode. When it finds  the respective interface in the interface definition file, then it gets the interface type (for example DVS) and looks for the interface/bus specification to gather input and output ports.
+
+<br>
 
 <img width="199" alt="spec_module_psv" src="https://user-images.githubusercontent.com/18280417/193441974-d324f62a-768c-4e0e-8302-8ec45a741f09.png">
 
+In a *.psv or *.pv file, the user can simply call **&ModuleDef** and the flow will look for the module definition from the file name. In this example, "fil_eng" is the module name from the file name fil_eng.psv. Then it looks for this module in the module definition files.
 
-<br> <br>
+<br>
 
 <img width="500" alt="spec_generated_sv" src="https://user-images.githubusercontent.com/18280417/193462908-aa0e8b99-9168-47ad-befa-d912a019d67b.png">
 
+The above example is the auto generated module using the SPEC flow. The flow errors out if any new signal from the sub-module hierarchy pops up as an input or output port at this module top. This reduces build or simulation breaks at the module or upper level hierarchies. The RTL owner needs to fix those issues before checking in the code. This drastically reduces build breaks.
 
+<br>
 
+**NOTE:**
+It is not recommended to use the SPEC flow for every module in a project. It's better to use SPEC flow at a higher level hierarchies to reduce overhead.
 
 
