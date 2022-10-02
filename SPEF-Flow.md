@@ -25,6 +25,12 @@ There are 3 types of files needed for the SPEC Flow.
 # Interface Definition Format
 
 <img width="550" alt="spec_flow_interface_def_example" src="https://user-images.githubusercontent.com/18280417/193439774-986c62d8-1b5b-491a-ba92-87de5d80e88d.png">
+ 
+ <br> 
+
+
+<img width="600" alt="spec_flow_interface_def2" src="https://user-images.githubusercontent.com/18280417/193440817-0f33fb2c-155c-4576-9ca4-c848b9bc36c8.png">
+
 
 The following is a spec example for a DVS (data-valid-stall) bus.
 
@@ -55,4 +61,11 @@ In the above example,
 * <INTERFACE_NAME_LC> is replaced with lower case of sch2fil
 * <PACKAGE> is an argument and will be replaced with [127:0]
 
+# Module Definition Format
 
+<img width="500" alt="spec_flow_module_def" src="https://user-images.githubusercontent.com/18280417/193441412-9157eb9b-bbec-4c46-b6b1-a761c009cc83.png">
+
+<br> <br>
+
+
+<img width="250" alt="spec_flow_module_def_example" src="https://user-images.githubusercontent.com/18280417/193441186-1aa92800-5a57-4666-9c09-48456e4797b9.png">
