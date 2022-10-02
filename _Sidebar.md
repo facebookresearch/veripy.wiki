@@ -80,3 +80,7 @@
 
 ## [Command line Options](https://github.com/facebookresearch/veripy/wiki/Command-line-Options)
 
+# [Hierarchical Build Flow](https://github.com/facebookresearch/veripy/wiki/Hierarchical-Build-Flow)
+* [Build Flow Framework](https://github.com/facebookresearch/veripy/wiki/Hierarchical-Build-Flow#build-flow-framework)
+* [When to run “make makefile.inc”](https://github.com/facebookresearch/veripy/wiki/Hierarchical-Build-Flow#when-to-run-make-makefileinc)
+
