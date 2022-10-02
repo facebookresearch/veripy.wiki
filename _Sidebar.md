@@ -72,3 +72,6 @@
 ## [Misc. Commands](https://github.com/facebookresearch/veripy/wiki/Misc.-Commands)
 
 ## [Supported Unsupported Constructs](https://github.com/facebookresearch/veripy/wiki/Supported---Unsupported-Constructs)
+
+## [Command line Options](https://github.com/facebookresearch/veripy/wiki/Command-line-Options)
+
