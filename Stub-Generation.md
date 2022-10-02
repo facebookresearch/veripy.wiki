@@ -56,6 +56,17 @@ We can generated stubs from *.psv or *.pv or *.sv or *.v using the command line 
 
 <br>
 
+
+# Stub Template with RTL Code
+
+<img width="600" alt="stub_with_code" src="https://user-images.githubusercontent.com/18280417/193478524-c4ad2036-a1ad-4209-826a-837ffcc8e8f1.png">
+
+<br>
+
+# Stub Template without RTL Code
+<img width="600" alt="stub_wo_code" src="https://user-images.githubusercontent.com/18280417/193478521-847b3cca-db7a-4196-aa8f-5340c40b1563.png">
+
+
 ## Stub generation from *.sv or *.v
 `veripy.py pyramid_gen_drive0andz.v --stub --format verilog --output pyramid_gen_stub0andz_stub.v`
 
