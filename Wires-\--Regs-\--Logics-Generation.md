@@ -4,7 +4,7 @@ The user can have manual declarations in their code and VeriPy declares only the
 
 # ***Automated Wires Declaration (Verilog Mode)***  
 
-`&Wires;` <br> 
+**`&Wires;`**
 
 * Generates wire declarations automatically by parsing the signal usage.
 * User can have manual or Force wire declarations for overriding.
@@ -12,13 +12,13 @@ The user can have manual declarations in their code and VeriPy declares only the
  
 # ***Automated Regs Declaration (Verilog Mode)***  
 
-`&Regs; ` <br>
+**`&Regs;`**
 * Generates reg declarations automatically by parsing the signal usage.
 * User can have manual or Force reg declarations for overriding.
 
 # ***Automated Logics Declaration (SystemVerilog Mode)***  
  
-`&Logics; ` <br>
+**`&Logics;`**
 * All the signals will be declared as logic.
 * User can have manual or Force logic declarations for overriding.
 
