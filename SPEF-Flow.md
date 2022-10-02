@@ -17,7 +17,6 @@ The following are the standard keywords in a spec format.
 * INTERFACE_NAME_LC 
 * INTERFACE_NAME_UC 
 
-
 <br> 
 
 The following is a spec example for a DVS (data-valid-stall) bus.
@@ -53,36 +52,47 @@ The following example shows how a new interface is instanced using name based ar
 
 <img width="250" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
 
-In the above example for name based arguments, the flow splits each argument with = and replaces the LHS with RHS values.
+In the above example for name based arguments, the flow splits each argument with = and replaces the LHS with RHS values in the DVS spec.
 
 # Module Definition Format
 
 <img width="500" alt="spec_flow_module_def" src="https://user-images.githubusercontent.com/18280417/193441412-9157eb9b-bbec-4c46-b6b1-a761c009cc83.png">
 
-<br> <br>
+<br>
 
-<img width="230" alt="spec_flow_module_def_example" src="https://user-images.githubusercontent.com/18280417/193441786-16ec50b8-913e-4373-9b96-98d84d44a0b3.png">
+The follow is a module definition example in YAML format. "fil_eng" is the module name. When a user uses &ModuleDef in a *.psv file, the flow looks for the respective module definition in all the module definition files.
 
-<br> <br>
+<img width="377" alt="spec_flow_module_def_example" src="https://user-images.githubusercontent.com/18280417/193468168-2a9bab30-3f57-4d6d-8d66-5b0a1c265462.png">
 
-# Multi-instance of a interface with prefix/suffix
+There are three components in a module definition.
 
+**PARAM:**
+* All the parameters that needs to be part of the module declaration should be listed.
+* If a module does not need parameter, the user needs leave this section empty.
 
+**IN:**
+* List all the interfaces that port direction need not be reversed from the specification
+* If there is no interface definition found for an item listed in this section, the flow declares it as a standalone wire or logic.
+* prefix_iter or suffix_iter can be used to repeat the same interface multiple times with different prefixes or suffixes.
 
-# SPEC Flow Example
+**OUT:**
+* List all the interfaces that port directions need to be reversed.
+* If there is no interface definition found for an item listed in this section, the flow declares it as a standalone wire or logic.
+* prefix_iter or suffix_iter can be used to repeat the same interface multiple times with different prefixes or suffixes.
+
+<br>
+
+# An example for SPEC Flow
 
 <img width="666" alt="spec_interfaces_spec" src="https://user-images.githubusercontent.com/18280417/193441923-0cd60662-1027-4c20-8af4-cfe23ad63900.png">
-
 
 <br> <br>
 
 <img width="314" alt="spec_interfaces_def" src="https://user-images.githubusercontent.com/18280417/193441955-d2bfb42f-7d35-4d6a-bffc-89e83b986444.png">
 
-
 <br> <br>
 
-<img width="407" alt="spec_module_def" src="https://user-images.githubusercontent.com/18280417/193441964-77a4aa69-b3c9-47bf-b839-6720ba4e6019.png">
-
+<img width="377" alt="spec_flow_module_def_example" src="https://user-images.githubusercontent.com/18280417/193468176-23d7f40c-f68b-4302-945d-57267c1e93ee.png">
 
 <br> <br>
 
