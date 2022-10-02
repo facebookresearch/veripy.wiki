@@ -124,8 +124,11 @@ In a *.psv or *.pv file, the user can simply call **&ModuleDef** and the flow wi
 
 <img width="500" alt="spec_generated_sv" src="https://user-images.githubusercontent.com/18280417/193462908-aa0e8b99-9168-47ad-befa-d912a019d67b.png">
 
-The above example is the auto generated module using the SPEC flow. The flow errors out if any new signal from the sub-module hierarchy pops up as an input or output port at this module top. This reduces build or simulation breaks at the module or upper level hierarchies. The RTL owner needs to fix those issues before checking in the code. This drastically reduces build breaks.
+The above example is the auto generated module using the SPEC flow. The flow errors out if any new signal from the sub-module hierarchy pops up as an input or output port at this module top. This reduces build or simulation breaks at the module or upper level hierarchies. The RTL owner needs to fix those issues before checking in the code.
 
+<br>
+
+Overall, SPEC flow enables building quickly the skeleton of the Chip or IP at the beginning of a project. This also drastically reduces build breaks. 
 <br>
 
 **NOTE:**
