@@ -31,13 +31,12 @@ The following is a spec example for a DVS (data-valid-stall) bus.
 
 <br> 
 
-The following example shows how a new interface is instanced using name based arguments passing. In this method, each argument value is passed with ARG_NAME and VALUE concatenated with =.
-
-<br>
+The following example shows how a new interface is instanced using positional arguments passing. In this mode, the user need to pass the arguments in the order the arguments are specified in the interface specification.
 
 <img width="200" alt="spec_flow_if_def_call" src="https://user-images.githubusercontent.com/18280417/193437768-c8e80f5c-37a6-44d7-8cb1-7eee7699c7fa.png"> 
 
 <br> 
+
 In the above example, 
 
 * DVS is the interface spec. The flow looks for interface spec for DVS in all the interface.spec files.
@@ -48,11 +47,11 @@ In the above example,
 
 * PACKAGE is an argument and will be replaced with [31:0]
 
- 
-The following example shows how a new interface is instanced using positional arguments passing. In this mode, the user need to pass the arguments in the order the arguments are specified in the interface specification.
+<br>
+
+The following example shows how a new interface is instanced using name based arguments passing. In this method, each argument value is passed with ARG_NAME and VALUE concatenated with =.
 
 <img width="250" alt="spec_flow_mod_def_call" src="https://user-images.githubusercontent.com/18280417/193437771-3406a0f8-3b5f-41db-aa45-7aa8c16caee4.png">
-
 
 In the above example for name based arguments, the flow splits each argument with = and replaces the LHS with RHS values.
 
