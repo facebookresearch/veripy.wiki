@@ -66,6 +66,11 @@
 * [Module Definition Format](https://github.com/facebookresearch/veripy/wiki/SPEF-Flow#module-definition-format)
 * [An example for SPEC Flow](https://github.com/facebookresearch/veripy/wiki/SPEF-Flow#an-example-for-spec-flow)
 
+## [Stub Generation](https://github.com/facebookresearch/veripy/wiki/Stub-Generation)
+* [Stubs from *.pv or *.psv](https://github.com/facebookresearch/veripy/wiki/Stub-Generation#stubs-from-pv-or-psv)
+* [Stubs from *. v or *.sv](https://github.com/facebookresearch/veripy/wiki/Stub-Generation#stubs-from--v-or-sv)
+* [Command Line Stub Generation](https://github.com/facebookresearch/veripy/wiki/Stub-Generation#command-line-stub-generation)
+* [Sample stub generation commands](https://github.com/facebookresearch/veripy/wiki/Stub-Generation#sample-stub-generation-commands)
 
 ## [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
 
