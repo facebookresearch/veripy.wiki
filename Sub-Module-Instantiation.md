@@ -9,20 +9,34 @@ VeriPy does automatic instantiation of sub-modules for any RTL integration tasks
 
 # ***Various Commands for Auto Instantiation*** 
 
-**`&BeginInstance     <module_name>    [<instance_name>]    [<file_name>];` <br> <br> **
-**`&BuildCommand   <build_commandline_option>;` <br> <br> **
-**`&Param   <submod_param>   <top_param/top_define/constant>;` <br> <br> **
-**`&Connect   <sub_port_name>   <top_port_name>;` <br> <br> **
-**`&Connect   <sub_port_name>   <top_port_name>[<bit_definition>];` <br> <br> **
-**`&Connect   <sub_port_name>   {<signal1>[<bitdef>],<signal2>,...,<signal_n>}; ` <br> <br> **
-**`&Connect   <sub_port_name>   <CONSTANT/PARAMETER/DEFINE>;` <br> <br> **
-**`&Connect   <sub_port_name>;` <br> <br> **
-**`&Connect   /<search_pattern>/   /<replace_pattern>/;` <br> <br> **
-**`&Connect   /<search_pattern>/;` <br> <br> **
-**`&Connect   /<search_pattern>/   <CONSTANT/PARAMETER/DEFINE>;` <br> <br> **
-**`&Connect   /<search_pattern>/   /<replace_pattern>/   [INPUTS|OUTPUTS];` <br> <br> **
-**`&Connect   /<search_pattern>/   /<replace_pattern>/   [INPUTS|OUTPUTS];` <br> <br> **
-**`&EndInstance;` <br> <br> **
+**`&BeginInstance     <module_name>    [<instance_name>]    [<file_name>];`**
+
+**`&BuildCommand   <build_commandline_option>;`**
+
+**`&Param   <submod_param>   <top_param/top_define/constant>;`**
+
+**`&Connect   <sub_port_name>   <top_port_name>;`**
+
+**`&Connect   <sub_port_name>   <top_port_name>[<bit_definition>];`**
+
+**`&Connect   <sub_port_name>   {<signal1>[<bitdef>],<signal2>,...,<signal_n>}; `**
+
+**`&Connect   <sub_port_name>   <CONSTANT/PARAMETER/DEFINE>;`**
+
+**`&Connect   <sub_port_name>;`**
+
+**`&Connect   /<search_pattern>/   /<replace_pattern>/;`**
+
+**`&Connect   /<search_pattern>/;`**
+
+**`&Connect   /<search_pattern>/   <CONSTANT/PARAMETER/DEFINE>;`**
+
+**`&Connect   /<search_pattern>/   /<replace_pattern>/   [INPUTS|OUTPUTS];`**
+
+**`&Connect   /<search_pattern>/   /<replace_pattern>/   [INPUTS|OUTPUTS];`**
+
+**`&EndInstance;`**
+
 
 # &BeginInstance
 **`&BeginInstance   <module_name>  [<instance_name>]  [<file_name>]; `**
