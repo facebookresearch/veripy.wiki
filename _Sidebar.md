@@ -72,6 +72,12 @@
 * [Command Line Stub Generation](https://github.com/facebookresearch/veripy/wiki/Stub-Generation#command-line-stub-generation)
 * [Sample stub generation commands](https://github.com/facebookresearch/veripy/wiki/Stub-Generation#sample-stub-generation-commands)
 
+## [Plugins](https://github.com/facebookresearch/veripy/wiki/Plugins)
+* [&pipe](https://github.com/facebookresearch/veripy/wiki/Plugins#pipe)
+* [&fsm](https://github.com/facebookresearch/veripy/wiki/Plugins#fsm)
+* [&Pkg2Assign](https://github.com/facebookresearch/veripy/wiki/Plugins#pkg2assign)
+* [&Assign2Pkg](https://github.com/facebookresearch/veripy/wiki/Plugins#assign2pkg)
+
 ## [Memory Wrapper Generation](https://github.com/facebookresearch/veripy/wiki/Memory-Wrapper-Generation)
 
 ## [Generate Blocks](https://github.com/facebookresearch/veripy/wiki/Generate-Blocks)
