@@ -7,10 +7,10 @@ This plug-in generates code for different type of pipeline insertion.
 **`&Pipe(type, width, in, out);`**
 
 The pipe_type can be the following
-* ss
-* sv
-* svs
-* ssv
+* ss - split with stall
+* sv - split with valid/data
+* svs - split first valid/data then stall
+* ssv - split first stall then valid/data
 
 **Example:** <br>
 **`&Pipe(svr, 80, ps2res, tu2se);`**
