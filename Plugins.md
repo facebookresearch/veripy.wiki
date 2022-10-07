@@ -31,7 +31,7 @@ Generates non resettable flop logic with enable.<br>
 
 <br>
 
-# &fb_enflop_rst(clk, rst, rstval, en, d, q);
+# &fb_enflop_rst
 Generates resettable flop logic with enable and reset value to 0s.<br>
 **Format:** <br>
 **&fb_enflop_rst(clk, rst, rstval, en, d, q);<br>**
@@ -46,7 +46,7 @@ Generates resettable flop logic with enable and reset value to 0s.<br>
 
 <br>
 
-# &fb_enflop_rs(clk, rst, en, d, q);
+# &fb_enflop_rs
 Generates resettable flop logic with enable and user defined reset value.<br>
 **Format:** <br>
 `&fb_enflop_rs(clk, rst, en, d, q);<br>`
