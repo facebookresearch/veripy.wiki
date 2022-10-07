@@ -2,6 +2,10 @@ VeriPy has the follow plugins that can be called inside a *.psv or *.pv to gener
 
 # &pipe
 This plug-in generates code for different type of pipeline insertion.
+* split with stall
+* split with valid/data
+* split first valid/data then stall
+* split first stall then valid/data
 
 **Format:**<br>
 **`&Pipe(type, width, in, out);`**
