@@ -18,11 +18,6 @@ The pipe_type can be the following
 
 <br>
 
-# &fsm
-
-
-<br>
-
 # &Pkg2Assign
 
 
@@ -69,3 +64,9 @@ Generates resettable flop logic with enable and user defined reset value.<br>
     `if (~rst_n) begin gnt_d[8:0] <= 8'b0000_0000; end` <br>
     `else if (gnt_we) begin gnt_d[8:0] <= gnt_in[8:0]; end` <br>
 `end` <br>
+
+
+# &fsm
+
+
+<br>
