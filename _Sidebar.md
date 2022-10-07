@@ -78,8 +78,8 @@
 * [&Pkg2Assign](https://github.com/facebookresearch/veripy/wiki/Plugins#pkg2assign)
 * [&Assign2Pkg](https://github.com/facebookresearch/veripy/wiki/Plugins#assign2pkg)
 * [&fb_enflop](https://github.com/facebookresearch/veripy/wiki/Plugins#fb_enflop)
-* [&fb_enflop_rst(clk, rst, rstval, en, d, q);](https://github.com/facebookresearch/veripy/wiki/Plugins#fb_enflop_rstclk-rst-rstval-en-d-q)
-* [&fb_enflop_rs(clk, rst, en, d, q);](https://github.com/facebookresearch/veripy/wiki/Plugins#fb_enflop_rsclk-rst-en-d-q)
+* [&fb_enflop_rst](https://github.com/facebookresearch/veripy/wiki/Plugins#fb_enflop_rst)
+* [&fb_enflop_rs](https://github.com/facebookresearch/veripy/wiki/Plugins#fb_enflop_rs)
 
 ## [Memory Wrapper Generation](https://github.com/facebookresearch/veripy/wiki/Memory-Wrapper-Generation)
 
