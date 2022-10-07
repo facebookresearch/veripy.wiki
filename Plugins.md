@@ -1,6 +1,19 @@
 VeriPy has the follow plugins that can be called inside a *.psv or *.pv to generate code. User can easily add new functions for different code generation functionality.
 
 # &pipe
+This plug-in generates code for different type of pipeline insertion.
+
+**Format:**<br>
+**`&Pipe(type, width, in, out);`**
+
+The pipe_type can be the following
+* ss
+* sv
+* svs
+* ssv
+
+**Example:** <br>
+**`&Pipe(svr, 80, ps2res, tu2se);`**
 
 
 <br>
