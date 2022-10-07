@@ -2,10 +2,6 @@ VeriPy has the follow plugins that can be called inside a *.psv or *.pv to gener
 
 # &pipe
 This plug-in generates code for different type of pipeline insertion.
-* split with stall
-* split with valid/data
-* split first valid/data then stall
-* split first stall then valid/data
 
 **Format:**<br>
 **`&Pipe(type, width, in, out);`**
@@ -16,8 +12,45 @@ The pipe_type can be the following
 * svs - split first valid/data then stall
 * ssv - split first stall then valid/data
 
-**Example:** <br>
-**`&Pipe(svr, 80, ps2res, tu2se);`**
+### Split with stall
+**`//&Pipe(ss, 32, ss_i, ss_o);`** <br>
+
+`assign set_ss_i_skid_valid = ss_i_valid & !ss_i_skid_valid & ss_o_stall;` <br>
+`assign clr_ss_i_skid_valid = ss_i_skid_valid & !ss_o_stall;` <br>
+`assign ss_i_skid_valid_nxt = set_ss_i_skid_valid? 1'b1 : clr_ss_i_skid_valid? 1'b0 : ss_i_skid_valid;` <br>
+
+`always_ff @ (posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `ss_i_skid_valid <= 1'b0;` <br>
+    `end` <br>
+    `else begin` <br>
+        `ss_i_skid_valid <= ss_i_skid_valid_nxt;` <br>
+    `end` <br>
+`end` <br>
+
+`assign ss_i_stall = ss_i_skid_valid;` <br>
+
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `ss_i_skid_data <= '0;` <br>
+    `end` <br>
+    `else if ( set_ss_i_skid_valid ) begin` <br>
+        `ss_i_skid_data[31 :0] <= ss_i_data[31 :0];` <br>
+    `end` <br>
+`end` <br>
+
+`assign ss_o_valid = ss_i_skid_valid ? 1'b1 : ss_i_valid;` <br>
+`assign ss_o_data[31 :0] = ss_i_skid_valid ? ss_i_skid_data : ss_i_data;` <br>
+
+
+### Split with valid/data
+
+
+### Split first valid/data then stall
+
+
+### Split first stall then valid/data
+
 
 
 <br>
