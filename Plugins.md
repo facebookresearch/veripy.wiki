@@ -14,7 +14,6 @@ The pipe_type can be the following
 
 ### Split with stall
 **`//&Pipe(ss, 32, ss_i, ss_o);`** <br>
-
 `assign set_ss_i_skid_valid = ss_i_valid & !ss_i_skid_valid & ss_o_stall;` <br>
 `assign clr_ss_i_skid_valid = ss_i_skid_valid & !ss_o_stall;` <br>
 `assign ss_i_skid_valid_nxt = set_ss_i_skid_valid? 1'b1 : clr_ss_i_skid_valid? 1'b0 : ss_i_skid_valid;` <br>
@@ -44,14 +43,125 @@ The pipe_type can be the following
 
 
 ### Split with valid/data
+**`//&Pipe(sv, 32, sv_i, sv_o);`** <br>
+`assign sv_i_stall = (sv_o_valid & sv_o_stall);` <br>
 
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if (!arst_n ) begin` <br>
+        `sv_o_data <= '0;` <br>
+    `end` <br>
+    `else if ( sv_i_valid & !sv_i_stall ) begin` <br>
+        `sv_o_data[31 :0] <= sv_i_data[31 :0];` <br>
+    `end` <br>
+`end` <br>
+
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `sv_o_valid <= 1'b0;` <br>
+    `end` <br>
+    `else if ( !sv_i_stall ) begin` <br>
+        `sv_o_valid <= sv_i_valid;` <br>
+    `end` <br>
+`end` <br>
+ <br>
 
 ### Split first valid/data then stall
+**`//&Pipe(svs, 32, svs_i, svs_o);`** <br>
+`assign svs_i_stall = (svs_i_pipe_valid & svs_i_pipe_stall);` <br>
 
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if (!arst_n ) begin` <br>
+        `svs_i_pipe_data <= '0;` <br>
+    `end` <br>
+    `else if ( svs_i_valid & !svs_i_stall ) begin` <br>
+        `svs_i_pipe_data[31 :0] <= svs_i_data[31 :0];` <br>
+    `end` <br>
+`end` <br>
+
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `svs_i_pipe_valid <= 1'b0;` <br>
+    `end` <br>
+    `else if ( !svs_i_stall ) begin` <br>
+        `svs_i_pipe_valid <= svs_i_valid;` <br>
+    `end` <br>
+`end` <br>
+
+`assign set_svs_i_skid_valid = svs_i_pipe_valid & !svs_i_skid_valid & svs_o_stall;` <br>
+`assign clr_svs_i_skid_valid = svs_i_skid_valid & !svs_o_stall;` <br>
+`assign svs_i_skid_valid_nxt = set_svs_i_skid_valid? 1'b1 : clr_svs_i_skid_valid? 1'b0 : svs_i_skid_valid;` <br>
+
+`always_ff @ (posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `svs_i_skid_valid <= 1'b0;` <br>
+    `end` <br>
+    `else begin` <br>
+        `svs_i_skid_valid <= svs_i_skid_valid_nxt;` <br>
+    `end` <br>
+`end` <br>
+
+`assign svs_i_pipe_stall = svs_i_skid_valid;` <br>
+
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `svs_i_skid_data <= '0;` <br>
+    `end` <br>
+    `else if ( set_svs_i_skid_valid ) begin` <br>
+        `svs_i_skid_data[31 :0] <= svs_i_pipe_data[31 :0];` <br>
+    `end` <br>
+`end` <br>
+
+`assign svs_o_valid = svs_i_skid_valid ? 1'b1 : svs_i_pipe_valid;` <br>
+`assign svs_o_data[31 :0] = svs_i_skid_valid ? svs_i_skid_data : svs_i_pipe_data;` <br>
 
 ### Split first stall then valid/data
+**`//&Pipe(ssv, 32, ssv_i, ssv_o);`** <br>
+`assign set_ssv_i_skid_valid = ssv_i_valid & !ssv_i_skid_valid & ssv_i_pipe_stall;` <br>
+`assign clr_ssv_i_skid_valid = ssv_i_skid_valid & !ssv_i_pipe_stall;` <br>
+`assign ssv_i_skid_valid_nxt = set_ssv_i_skid_valid? 1'b1 : clr_ssv_i_skid_valid? 1'b0 : ssv_i_skid_valid;` <br>
 
+`always_ff @ (posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `ssv_i_skid_valid <= 1'b0;` <br>
+    `end` <br>
+    `else begin` <br>
+        `ssv_i_skid_valid <= ssv_i_skid_valid_nxt;` <br>
+    `end` <br>
+`end` <br>
 
+`assign ssv_i_stall = ssv_i_skid_valid;` <br>
+
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `ssv_i_skid_data <= '0;` <br>
+    `end` <br>
+    `else if ( set_ssv_i_skid_valid ) begin` <br>
+        `ssv_i_skid_data[31 :0] <= ssv_i_data[31 :0];` <br>
+    `end` <br>
+`end` <br>
+
+`assign ssv_i_pipe_valid = ssv_i_skid_valid ? 1'b1 : ssv_i_valid;` <br>
+`assign ssv_i_pipe_data[31 :0] = ssv_i_skid_valid ? ssv_i_skid_data : ssv_i_data;` <br>
+
+`assign ssv_i_pipe_stall = (ssv_o_valid & ssv_o_stall);` <br>
+
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if (!arst_n ) begin` <br>
+        `ssv_o_data <= '0;` <br>
+    `end` <br>
+    `else if ( ssv_i_pipe_valid & !ssv_i_pipe_stall ) begin` <br>
+        `ssv_o_data[31 :0] <= ssv_i_pipe_data[31 :0];` <br>
+    `end` <br>
+`end` <br>
+
+`always_ff @(posedge clk or negedge arst_n ) begin` <br>
+    `if ( !arst_n ) begin` <br>
+        `ssv_o_valid <= 1'b0;` <br>
+    `end` <br>
+    `else if ( !ssv_i_pipe_stall ) begin` <br>
+        `ssv_o_valid <= ssv_i_pipe_valid;` <br>
+    `end` <br>
+`end` <br>
 
 <br>
 
