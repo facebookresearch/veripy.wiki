@@ -56,19 +56,19 @@ In general, RTL designer spends more than 30% time on mundane tasks like declara
 
 in the following example, during the debug RTL owner identifies a need for generating a signal cond_a from a deep sub-block on the left side and use it on the right side module under different hierarchy. When we use automation, the RTL engineer simply needs to add an assign statement to generate the signal on the left side module and use that signal on the right side module. When we build RTL using the bottom-up build flow, the signal cond_a automatically populated on the left side hierarchies as an output. The same signal is populated as an input on the right hierarchies. At the top level module, these connections are automatically made.
 
-<img width="1070" alt="why_automation" src="https://user-images.githubusercontent.com/18280417/193172098-cfc87192-a48f-4350-9515-89ce39bab312.png">
+<img width="800" alt="why_automation" src="https://user-images.githubusercontent.com/18280417/193172098-cfc87192-a48f-4350-9515-89ce39bab312.png">
 
 # **Templates & Examples**
 
 **A System Verilog Input File Template**
 
-<img width="250" alt="Example_PSV" src="https://user-images.githubusercontent.com/18280417/193186501-74269fe3-f4c9-40aa-91a3-2ce0d5000b78.png">
+<img width="300" alt="Example_PSV" src="https://user-images.githubusercontent.com/18280417/193186501-74269fe3-f4c9-40aa-91a3-2ce0d5000b78.png">
  <br> 
  <br>
 
 **A System Verilog Input File Template**
 
-<img width="250" alt="Example_PV" src="https://user-images.githubusercontent.com/18280417/193186511-20a5264e-c658-4160-8f1f-e4d626f003b5.png">
+<img width="300" alt="Example_PV" src="https://user-images.githubusercontent.com/18280417/193186511-20a5264e-c658-4160-8f1f-e4d626f003b5.png">
  <br> 
  <br>
 
