@@ -70,3 +70,5 @@ These variables can be used
 
 <img width="400" alt="Embedded_python_output" src="https://user-images.githubusercontent.com/18280417/193203679-1ebcaca4-8350-43a8-87ec-c962af12329a.png">
 
+# Python loading through command-line
+To-be-added
